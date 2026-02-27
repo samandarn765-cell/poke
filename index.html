@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-black">
+
+    <header>
+        <a class="flex  justify-center py-40" href=""> <img src="97c2c16d215737b8f997dbdd882f703a1c69a527.gif" alt=""></a>
+        <nav class="flex items-center py-10 px-[150px] gap-10">
+            <input class="w-[300px] bg-white rounded-lg px-40 " type="text" placeholder="search your pokemon">
+             <input class="w-[300px] bg-white rounded-lg px-40 " type="text" placeholder="all">
+              <input class="w-[300px] bg-white rounded-lg px-40 " type="text" placeholder="sort">
+                      <button class="bg-green-700 w-[200px] text-center rounded-lg hover:bg-green-500">seach</button>
+        </nav>
+
+    </header>
+    
+<ul id="poke" class="flex flex-wrap gap-8 justify-center"></ul>
+
+    <script src="./pokemons.js"></script>
+    <script src="./main.js"></script>
+</body>
+</html>
